@@ -32,7 +32,7 @@ https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm
 ### ARM64 /  AARCH64
 
 ```
-https://dl.google.com/linux/direct/google-chrome-stable_current_arm64.rpm](https://dl.google.com/linux/direct/google-chrome-stable_current_aarch64.rpm
+https://dl.google.com/linux/direct/google-chrome-stable_current_aarch64.rpm
 ```
 
 https://dl.google.com/linux/direct/google-chrome-stable_current_aarch64.rpm
